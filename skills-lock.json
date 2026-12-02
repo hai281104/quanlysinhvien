@@ -1,0 +1,100 @@
+{
+  "skills": {
+    "ai-elements": {
+      "commit": "b5269ff2778f0a5a26780ebbfe6ec68e8d8ed06a",
+      "computedHash": "9de93d47cca2c089d18464ead55b81abd3a1d9b4c416c200cae0ac2f2aed446c",
+      "installMode": "copy",
+      "skillPath": "skills/ai-elements/SKILL.md",
+      "source": "full-stack-skills/react-skills",
+      "sourceType": "github"
+    },
+    "hallmark": {
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "computedHash": "e5d4ee5cf0af2dcc81a23ef49b587fbfd71236ff9f9df9da12d3bf347e26e572",
+      "skillPath": "skills/hallmark/SKILL.md",
+      "source": "Nutlope/hallmark",
+      "sourceType": "github"
+    },
+    "nextjs": {
+      "commit": "b5269ff2778f0a5a26780ebbfe6ec68e8d8ed06a",
+      "computedHash": "96a209ffb80865bb626fa9978c76b0d4a251156cd0c972064d3acdd2276b8d3c",
+      "installMode": "copy",
+      "skillPath": "skills/nextjs/SKILL.md",
+      "source": "full-stack-skills/react-skills",
+      "sourceType": "github"
+    },
+    "openspec-apply-change": {
+      "commit": "b5269ff2778f0a5a26780ebbfe6ec68e8d8ed06a",
+      "computedHash": "0a0307e447211b8c9e30aab39f7521ddc14c68458ee84982d84cc28f15bf920d",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/openspec-apply-change/SKILL.md",
+      "source": "full-stack-skills/react-skills",
+      "sourceType": "github"
+    },
+    "openspec-archive-change": {
+      "commit": "b5269ff2778f0a5a26780ebbfe6ec68e8d8ed06a",
+      "computedHash": "6d066b645b8328a96588934bdab235c69f5567b5894481efe55e789cb0a79b59",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/openspec-archive-change/SKILL.md",
+      "source": "full-stack-skills/react-skills",
+      "sourceType": "github"
+    },
+    "openspec-explore": {
+      "commit": "b5269ff2778f0a5a26780ebbfe6ec68e8d8ed06a",
+      "computedHash": "ab4d00600960f050f7c01a231e03cc3efa6bb1f2a0591cf24aa1ede3915327eb",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/openspec-explore/SKILL.md",
+      "source": "full-stack-skills/react-skills",
+      "sourceType": "github"
+    },
+    "openspec-propose": {
+      "commit": "b5269ff2778f0a5a26780ebbfe6ec68e8d8ed06a",
+      "computedHash": "02b282e7e88189a8e5af7e835bb13267cf717ec9cc8bfed057b748aa17b91fae",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/openspec-propose/SKILL.md",
+      "source": "full-stack-skills/react-skills",
+      "sourceType": "github"
+    },
+    "react": {
+      "commit": "b5269ff2778f0a5a26780ebbfe6ec68e8d8ed06a",
+      "computedHash": "d17130de2d1be616cf7b33d7d2aac7cf45e5dd5e3abfeac55030fba8f7a14873",
+      "installMode": "copy",
+      "skillPath": "skills/react/SKILL.md",
+      "source": "full-stack-skills/react-skills",
+      "sourceType": "github"
+    },
+    "react-hooks": {
+      "commit": "b5269ff2778f0a5a26780ebbfe6ec68e8d8ed06a",
+      "computedHash": "8522bcfe7be5bd78ccca25ee2bfc816f46c7556b32552fda704e22f628f405f9",
+      "installMode": "copy",
+      "skillPath": "skills/react-hooks/SKILL.md",
+      "source": "full-stack-skills/react-skills",
+      "sourceType": "github"
+    },
+    "react-native": {
+      "commit": "b5269ff2778f0a5a26780ebbfe6ec68e8d8ed06a",
+      "computedHash": "0a315f9cc89aa94aab59200f672fa4dba86ff42b326ae76b08bdddebc31c3944",
+      "installMode": "copy",
+      "skillPath": "skills/react-native/SKILL.md",
+      "source": "full-stack-skills/react-skills",
+      "sourceType": "github"
+    },
+    "react-native-project-creater": {
+      "commit": "b5269ff2778f0a5a26780ebbfe6ec68e8d8ed06a",
+      "computedHash": "3cc7a0de5da72c699be9276f7ed39441bd78d62660b0843f2109310c34554dde",
+      "installMode": "copy",
+      "skillPath": "skills/react-native-project-creater/SKILL.md",
+      "source": "full-stack-skills/react-skills",
+      "sourceType": "github"
+    },
+    "redux": {
+      "commit": "b5269ff2778f0a5a26780ebbfe6ec68e8d8ed06a",
+      "computedHash": "24e322aa85c3f5555e9c4e309675237a9b94dcd24ee5417b2d32ede82745da93",
+      "installMode": "copy",
+      "skillPath": "skills/redux/SKILL.md",
+      "source": "full-stack-skills/react-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,7 @@
+/.env
+/node_modules/
+/var/private/
+/frontend/node_modules/
+/frontend/dist/
+/.hallmark/
+/.agents/

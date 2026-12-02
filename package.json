@@ -1,0 +1,20 @@
+{
+  "name": "portal-sinh-vien",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API tra cứu mã số sinh viên dùng MySQL của WampServer",
+  "type": "commonjs",
+  "engines": {"node": ">=22.9.0"},
+  "scripts": {
+    "start": "node src/server.js",
+    "db:setup": "node bin/setup.js",
+    "account": "node bin/account.js",
+    "test:smoke": "node tests/smoke.js",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "frontend:preview": "npm --prefix frontend run preview"
+  },
+  "dependencies": {
+    "mysql2": "^3.15.3"
+  }
+}

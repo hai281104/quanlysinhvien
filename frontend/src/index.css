@@ -1,0 +1,285 @@
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: Coral (deal 1/3, seed vietnamese-university-student-directory-ac74·d164a192·2026-12-02·r0) · redesign: full
+ * nav: top bar on cotton stock · signature: student dossier sheet on felt desk · states: loading, empty, error, full
+ * axes: light/grotesk-sans/warm · posture: restrained · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E5 S4 R5 V5 · weakest: S, admin tables risked feeling generic; framed directory and dossiers as cotton stationery sheets over a felt desk with letterpress controls and groove tabs */
+/* Hallmark · answered F4 · .ctrl-btn--primary is the sole filled ink-board action per screen; .ctrl-btn--card is Coral's cotton-stock secondary and .ctrl-btn--danger is a bordered destructive action used only inside confirmation dialogs */
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./base.css" layer(base);
+
+@layer components {
+.font-code {
+  font-family: var(--font-outlier);
+  font-variant-numeric: tabular-nums;
+}
+
+.desk-surface {
+  background-color: var(--color-desk);
+  background-image:
+    radial-gradient(90% 120% at 0% 25%, var(--color-cotton), transparent 64%),
+    var(--tex-desk);
+}
+
+.stock-sheet {
+  background-color: var(--color-cotton);
+  background-image:
+    linear-gradient(100deg, var(--color-cotton), transparent 48%),
+    var(--tex-cotton);
+  color: var(--color-print);
+  border-radius: var(--radius-stock);
+  box-shadow: var(--edge-stock), var(--cast-stock);
+}
+
+.groove-track {
+  background-color: var(--color-paper-2);
+  border-radius: calc(var(--radius-stock) + var(--space-2xs));
+  box-shadow: var(--press-groove);
+}
+
+.groove-tab {
+  border-radius: var(--radius-input);
+  color: var(--color-muted);
+  white-space: nowrap;
+  transition: color var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out);
+}
+
+@media (hover: hover) {
+  .groove-tab:hover {
+    color: var(--color-ink);
+  }
+}
+
+.groove-tab[aria-current="page"],
+.groove-tab[aria-selected="true"] {
+  background-color: var(--color-cotton);
+  background-image: var(--tex-cotton);
+  color: var(--color-print);
+  box-shadow: var(--edge-stock), var(--cast-stock);
+}
+
+/* Letterpress controls: all 8 states */
+.ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  border: 0;
+  border-radius: var(--radius-stock);
+  font-weight: 500;
+  white-space: nowrap;
+  position: relative;
+  transition:
+    transform var(--dur-micro) var(--ease-out),
+    background-color var(--dur-micro) var(--ease-out),
+    color var(--dur-micro) var(--ease-out),
+    box-shadow var(--dur-short) var(--ease-out);
+}
+
+.ctrl-btn--sm {
+  min-height: 30px;
+  padding-inline: var(--space-xs);
+  font-size: var(--text-xs);
+}
+
+.ctrl-btn--sm::before {
+  content: "";
+  position: absolute;
+  inset: -4px 0;
+}
+
+.ctrl-btn--md {
+  min-height: 38px;
+  padding-inline: var(--space-md);
+  font-size: var(--text-sm);
+}
+
+.ctrl-btn--lg {
+  min-height: 42px;
+  padding-inline: var(--space-lg);
+  font-size: var(--text-sm);
+}
+
+.ctrl-btn--primary {
+  background-color: var(--color-board);
+  color: var(--color-board-type);
+  text-shadow: 0 -0.75px 0 var(--color-ink);
+  box-shadow: var(--cast-stock);
+}
+
+@media (hover: hover) {
+  .ctrl-btn--primary:not(:disabled):hover {
+    background-color: var(--color-board-hover);
+  }
+}
+
+.ctrl-btn--card {
+  background-color: var(--color-cotton);
+  background-image: var(--tex-cotton);
+  color: var(--color-print);
+  text-shadow: 0.5px 0.75px 0 var(--color-cotton);
+  box-shadow: var(--edge-stock), var(--cast-stock);
+}
+
+@media (hover: hover) {
+  .ctrl-btn--card:not(:disabled):hover {
+    transform: translateY(-1px);
+    box-shadow: var(--edge-stock), var(--cast-stock-lift);
+  }
+}
+
+.ctrl-btn--ghost {
+  background-color: transparent;
+  color: var(--color-ink-2);
+}
+
+@media (hover: hover) {
+  .ctrl-btn--ghost:not(:disabled):hover {
+    background-color: var(--color-paper-2);
+    color: var(--color-ink);
+  }
+}
+
+.ctrl-btn--danger {
+  background-color: var(--color-error-surface);
+  color: var(--color-error);
+  border: var(--rule-hair) solid var(--color-error-rule);
+}
+
+@media (hover: hover) {
+  .ctrl-btn--danger:not(:disabled):hover {
+    border-color: var(--color-error);
+  }
+}
+
+.ctrl-btn:not(:disabled):active {
+  transform: translateY(1px);
+}
+
+.ctrl-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Inputs, selects, textareas */
+.field-control {
+  display: block;
+  width: 100%;
+  min-height: 36px;
+  padding: var(--space-2xs) var(--space-sm);
+  border: var(--rule-hair) solid var(--color-muted);
+  border-radius: var(--radius-input);
+  background-color: var(--color-cotton);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  line-height: 1.4;
+  outline: 2px solid transparent;
+  outline-offset: -3px;
+  transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+}
+
+.field-control::placeholder {
+  color: var(--color-muted);
+}
+
+@media (hover: hover) {
+  .field-control:not(:disabled):hover {
+    background-color: var(--color-paper);
+  }
+}
+
+.field-control:focus-visible {
+  outline-color: var(--color-focus);
+  border-color: var(--color-ink-2);
+}
+
+.field-control:active {
+  border-color: var(--color-ink);
+}
+
+.field-control[aria-invalid="true"] {
+  border-color: var(--color-error);
+}
+
+.field-control:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  background-color: var(--color-paper-2);
+}
+
+.field-helper {
+  min-height: 1lh;
+  font-size: var(--text-xs);
+  line-height: 1.4;
+}
+
+.icon-hit {
+  position: relative;
+}
+
+.icon-hit::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+}
+
+.settled-stamp {
+  display: inline-flex;
+  align-items: center;
+  border: var(--rule-hair) solid var(--color-paid);
+  border-radius: var(--radius-input);
+  padding: var(--space-3xs) var(--space-xs);
+  color: var(--color-paid);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.registry-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: var(--text-sm);
+}
+
+.registry-table thead th {
+  padding: var(--space-xs) var(--space-sm);
+  border-bottom: var(--rule-hair) solid var(--color-rule-2);
+  color: var(--color-muted);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.registry-table tbody td {
+  padding: var(--space-xs) var(--space-sm);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.registry-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+@media (hover: hover) {
+  .registry-table tbody tr:hover td {
+    background-color: var(--color-paper);
+  }
+}
+
+.cell-clip {
+  display: inline-block;
+  max-width: 18rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: bottom;
+}
+
+.portal-container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+}
